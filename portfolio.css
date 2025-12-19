@@ -1,0 +1,112 @@
+body{
+    background-image: url("Image.avif");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+#largebox{
+    border-radius: 24px;
+    display: block;
+    height: 550px;
+    width: 400px;
+    background-color: #f5f5f5;
+    margin-top: 10%;
+    margin-left: 10%;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+    transition: all 0.5s ease;
+}
+#largebox #image{
+    display: block;
+    height: 120px;      
+    width: 120px;   
+    background-image: url("photo1.jpeg");
+    background-size: cover;
+    margin-left: 140px;
+    border-radius: 50%;
+    background-position: center;
+    outline: none;
+    border: 5px solid #3b3b42;
+}
+#largebox #h2{
+    margin-top: 10px;
+    margin-left: 150px;
+}
+#largebox #p{
+    margin-top: 0px;
+    margin-left: 150px;
+    font-size: large;
+}
+#largebox #p2{
+    margin-top: 0px;
+    margin-left: 150px;
+    font-size: large;
+    margin-bottom: 0%;
+}
+#largebox #p3{
+    margin-left: 130px;
+    font-size: large;
+    padding: 0%;
+    margin-top: 0%;
+}
+#largebox #username{
+    margin-left: 130px;
+    outline: none;
+    border: 2px solid;
+    border-radius: 20px;
+    padding: 10px 10px;
+}
+#largebox #message{
+    margin-top: 10px;
+    margin-left: 110px;
+    outline: none;
+    border: 2px solid;
+    border-radius: 20px;
+    padding: 10px 10px;
+}
+#largebox #button{
+    padding: 20px 70px;
+    margin-top: 10px;
+    margin-left: 120px;
+    cursor: pointer;
+    margin-bottom: 20px;
+
+    background: #f0f0f0;
+    color: #111;
+
+    border: none;
+    border-radius: 12px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+#largebox #a{
+    padding: 0px 70px;
+    margin-top: 0px;
+    margin-left: 100px;
+    cursor: pointer;
+    display: inline-block;
+    color: purple;
+}
+#largebox:hover{
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 35px 80px rgba(0,0,0,0.55);
+}
+#largebox #button:hover{
+    background: #4c4c4d;
+    color: white;
+    box-shadow: 0 10px 20px rgba(108,99,255,0.3);
+}
+
+#largebox #username:hover{
+    background-color: antiquewhite;
+    transform: translateY(-2px) scale(1.02);
+    transition: all 0.5s ease;
+}
+#largebox #message:hover{
+    background-color: antiquewhite;
+    transform: translateY(-2px) scale(1.02);
+    transition: all 0.5s ease;
+}
